@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">نبض سیستم</string>
+    <string name="app_subtitle">مانیتورینگ دقیق منابع و تحلیل برنامه‌ها</string>
+
+    <!-- Navigation -->
+    <string name="nav_overview">داشبورد</string>
+    <string name="nav_apps">برنامه‌ها</string>
+    <string name="nav_resources">منابع</string>
+    <string name="nav_guardian">بهینه‌سازی</string>
+
+    <!-- Hero & Status -->
+    <string name="system_health_title">شاخص پایداری سیستم</string>
+    <string name="status_optimal">عملکرد ایده‌آل</string>
+    <string name="status_moderate">بار متوسط</string>
+    <string name="status_heavy">مصرف بالا</string>
+    <string name="live_telemetry_badge">پایش زنده</string>
+
+    <!-- Battery Optimization Bypass -->
+    <string name="bypass_active_title">بهینه‌سازی باتری دور زده شد</string>
+    <string name="bypass_active_desc">نبض سیستم بدون محدودیت Doze و App Standby در پس‌زمینه فعالیت می‌کند.</string>
+    <string name="bypass_inactive_title">محدودیت بهینه‌سازی باتری فعال است</string>
+    <string name="bypass_inactive_desc">برای پایش دقیق و بدون وقفه منابع، بهینه‌سازی باتری اندروید را برای این برنامه دور بزنید.</string>
+    <string name="bypass_action_button">دور زدن بهینه‌سازی باتری</string>
+    <string name="bypass_settings_button">تنظیمات لیست باتری</string>
+    <string name="bypass_badge_active">بدون محدودیت</string>
+    <string name="bypass_badge_inactive">محدود شده</string>
+
+    <!-- Usage Access -->
+    <string name="usage_access_active_title">دسترسی آمار مصرف فعال است</string>
+    <string name="usage_access_active_desc">داده‌های دقیق زمان استفاده، ترافیک اینترنت و فضای هر برنامه در دسترس است.</string>
+    <string name="usage_access_inactive_title">دسترسی آمار مصرف برنامه‌ها</string>
+    <string name="usage_access_inactive_desc">برای تحلیل کامل ترافیک اینترنت، کش و زمان اجرای هر نرم‌افزار، مجوز Usage Access را فعال کنید.</string>
+    <string name="usage_access_button">فعال‌سازی دسترسی مصرف</string>
+    <string name="usage_badge_active">دسترسی کامل</string>
+    <string name="usage_badge_inactive">نیاز به مجوز</string>
+
+    <!-- Cards & Metrics -->
+    <string name="metric_ram">حافظه رم</string>
+    <string name="metric_storage">فضای ذخیره‌سازی</string>
+    <string name="metric_battery">باتری و انرژی</string>
+    <string name="metric_network">اینترنت و شبکه</string>
+    <string name="metric_cpu">پردازنده</string>
+
+    <string name="label_used">مصرف‌شده</string>
+    <string name="label_free">آزاد</string>
+    <string name="label_total">کل</string>
+    <string name="label_download">دانلود</string>
+    <string name="label_upload">آپلود</string>
+    <string name="label_temperature">دما</string>
+    <string name="label_voltage">ولتاژ</string>
+    <string name="label_current">جریان لحظه‌ای</string>
+    <string name="label_health">سلامت</string>
+    <string name="label_technology">فناوری</string>
+    <string name="label_capacity_now">شارژ ذخیره</string>
+    <string name="label_power_save">ذخیره نیرو</string>
+    <string name="label_thermal">وضعیت حرارتی</string>
+    <string name="label_cores">هسته‌ها</string>
+    <string name="label_architecture">معماری</string>
+    <string name="label_network_type">نوع اتصال</string>
+    <string name="label_link_speed">پهنای باند لینک</string>
+    <string name="label_metered">محدودیت حجمی</string>
+    <string name="label_mobile_total">داده همراه</string>
+    <string name="label_wifi_total">وای‌فای</string>
+
+    <!-- Live Chart -->
+    <string name="chart_title">نمودار زنده تله‌متری</string>
+    <string name="chart_tab_ram">فشار رم</string>
+    <string name="chart_tab_net">سرعت شبکه</string>
+    <string name="chart_tab_battery">دمای باتری</string>
+
+    <!-- Apps Analyzer -->
+    <string name="apps_header_title">تحلیل مصرف نرم‌افزارها</string>
+    <string name="apps_search_hint">جستجوی نام یا پکیج برنامه...</string>
+    <string name="apps_refresh">به‌روزرسانی تحلیل</string>
+    <string name="apps_top_consumers">پرمصرف‌ترین برنامه‌ها</string>
+    <string name="apps_see_all">مشاهده همه</string>
+    <string name="apps_empty_title">برنامه‌ای یافت نشد</string>
+    <string name="apps_empty_desc">عبارت جستجو را تغییر دهید یا تحلیل را به‌روزرسانی کنید.</string>
+    <string name="apps_loading">در حال آنالیز منابع نرم‌افزارها...</string>
+
+    <string name="range_24h">۲۴ ساعت</string>
+    <string name="range_7d">۷ روز</string>
+    <string name="range_30d">۳۰ روز</string>
+
+    <string name="sort_impact">مصرف کلی</string>
+    <string name="sort_network">اینترنت</string>
+    <string name="sort_storage">حافظه</string>
+    <string name="sort_screen">زمان اجرا</string>
+    <string name="sort_battery">تأثیر باتری</string>
+
+    <!-- App Detail Sheet -->
+    <string name="detail_storage_breakdown">تفکیک فضای ذخیره‌سازی</string>
+    <string name="detail_app_binary">فایل برنامه</string>
+    <string name="detail_app_data">داده‌های کاربر</string>
+    <string name="detail_app_cache">حافظه کش</string>
+    <string name="detail_network_breakdown">تفکیک مصرف اینترنت</string>
+    <string name="detail_usage_section">فعالیت و تأثیر انرژی</string>
+    <string name="detail_screen_time">زمان استفاده فعال</string>
+    <string name="detail_last_used">آخرین اجرا</string>
+    <string name="detail_battery_impact">شاخص فشار روی باتری</string>
+    <string name="detail_open_settings">تنظیمات سیستم برنامه</string>
+    <string name="detail_impact_note">تخمین شاخص مصرف بر اساس زمان فعالیت واقعی و حجم انتقال داده در بازه انتخابی</string>
+
+    <!-- Foreground Monitor Service -->
+    <string name="service_card_title">پایش مداوم در پس‌زمینه</string>
+    <string name="service_card_desc">نمایش زنده رم، باتری و سرعت اینترنت در نوار اعلان حتی هنگام قفل بودن صفحه</string>
+    <string name="service_channel_name">پایش زنده منابع سیستم</string>
+    <string name="service_channel_desc">اعلان دائمی برای نمایش مصرف لحظه‌ای رم، باتری و اینترنت</string>
+    <string name="service_stop_action">توقف پایش</string>
+    <string name="sampling_rate_title">سرعت نمونه‌برداری سنسورها</string>
+    <string name="sampling_fast">سریع (۱ ثانیه)</string>
+    <string name="sampling_balanced">متعادل (۲ ثانیه)</string>
+    <string name="sampling_eco">کم‌مصرف (۵ ثانیه)</string>
+    <string name="auto_bypass_prompt_title">درخواست خودکار دور زدن باتری در شروع</string>
+    <string name="auto_bypass_prompt_desc">اگر بهینه‌سازی باتری فعال باشد، هنگام باز شدن برنامه به‌طور خودکار پنجره معافیت نمایش داده شود.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_refresh">به‌روزرسانی داده‌ها</string>
+    <string name="cd_search">جستجو</string>
+    <string name="cd_clear_search">پاک کردن جستجو</string>
+    <string name="cd_close">بستن</string>
+    <string name="cd_hero_banner">پس‌زمینه گرافیکی تله‌متری سیستم</string>
+</resources>

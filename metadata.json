@@ -1,0 +1,6 @@
+{
+  "name": "نبض سیستم",
+  "description": "مانیتورینگ دقیق منابع سیستم، حافظه، اینترنت، باتری و تحلیل مصرف هر نرم‌افزار با امکان دور زدن بهینه‌سازی باتری",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
